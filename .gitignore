@@ -1,0 +1,24 @@
+node_modules/
+dist/
+logs/
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code local settings (user-specific permissions)
+.claude/
+
+# Benchmark output (keep scripts, exclude generated data)
+benchmark/results.json
+benchmark/report.html
+
+# Plugin data directory (created at runtime)
+plugin-data/

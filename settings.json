@@ -1,0 +1,18 @@
+{
+  "env": {
+    "RLM_MODEL": "claude-sonnet-4-20250514",
+    "RLM_MAX_FILES": "100",
+    "RLM_MAX_TOTAL_BYTES": "2000000",
+    "RLM_MAX_TIMEOUT": "180000",
+    "RLM_MAX_DEPTH": "1",
+    "RLM_COMPACTION_THRESHOLD": "0.85"
+  },
+  "permissions": {
+    "allow": [
+      "mcp__rlm__analyze_text",
+      "mcp__rlm__analyze_repo_slice",
+      "mcp__rlm__analyze_git_diff",
+      "mcp__rlm__get_trajectory"
+    ]
+  }
+}
